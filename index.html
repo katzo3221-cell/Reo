@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffe4ee">
+  <title>Just For You ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="hearts" aria-hidden="true"></div>
+  <main class="card">
+    <p class="brand">♡ JUST FOR YOU ♡</p>
+
+    <div class="gif-box">
+      <img id="reaction" src="assets/gifs/01.gif"
+           width="240" height="200" alt="ချစ်စရာ ကာတွန်းဝက်ဝံလေး">
+      <span id="fallback" hidden aria-hidden="true">🧸</span>
+    </div>
+
+    <h1 id="question" aria-live="polite">မောင့်ကို စိတ်ဆိုးနေတုန်းလား? 🥺</h1>
+
+    <section id="game" aria-label="အဖြေရွေးပါ">
+      <div id="arena">
+        <button id="yes" class="yes" type="button">Yes</button>
+      </div>
+      <button id="no" class="no" type="button">No</button>
+    </section>
+
+    <section id="ending" tabindex="-1" hidden>
+      <p class="letter">
+        စိတ်မဆိုးတော့ဘူးဆိုလို့ ပျော်လိုက်တာ<br>
+        မမရဲ့အပြုံးလေးကို အမြဲမြင်ချင်တယ်<br>
+        အများကြီးချစ်တယ်နော် 💗
+      </p>
+    </section>
+
+    <button id="music" class="secondary" type="button"
+            aria-pressed="false">♫ Music off</button>
+    <noscript>
+      <p class="notice">ခလုတ်များ အသုံးပြုရန် JavaScript ဖွင့်ထားသော Browser ဖြင့် Website Link ကို ဖွင့်ပါ။</p>
+    </noscript>
+  </main>
+</body>
+</html>
